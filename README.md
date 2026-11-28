@@ -84,24 +84,21 @@
 
 ### 📂 Featured Projects
 
-#### 🖐️ **[AirChord Studio (Hand Gesture Synthesizer)](https://github.com/Alexcvarghese/open_cam_music)**
+#### 🖐️ **[AirChord Studio (Hand Gesture Synthesizer)](https://github.com/Alexcvarghese/open_cam_music)** &nbsp; [![Live Demo](https://img.shields.io/badge/Demo-Live_App-059669?style=flat-square&logo=google-chrome&logoColor=white)](https://alexcvarghese.github.io/open_cam_music/)
 - **Description**: A high-performance, real-time computer vision musical instrument. Tracks 21 skeletal hand landmarks using MediaPipe Hands and continuously synthesizes rich polyphonic musical chords and soundscapes via Web Audio API.
 - **Key Features**:
   - Real-time 21-landmark 3D skeletal hand tracking.
   - Polyphonic Web Audio API synthesis engine (Sine, Saw, Square, Tri).
   - Native support for DroidCam & USB webcams with natural Mirror Mode.
 - **Tech Stack**: `JavaScript`, `MediaPipe Hands`, `Web Audio API`, `Python`, `HTML5/CSS3`
+- **Live URL**: [https://alexcvarghese.github.io/open_cam_music/](https://alexcvarghese.github.io/open_cam_music/)
+
+#### 🎵 **[Alexa Player](https://github.com/Alexcvarghese/alexa-player)** &nbsp; [![Live Demo](https://img.shields.io/badge/Demo-Live_App-4f46e5?style=flat-square&logo=google-chrome&logoColor=white)](https://alexcvarghese.github.io/alexa-player/) / **[Vibe Player](https://github.com/Alexcvarghese/vibeplayer)**
+- **Description**: Lightweight, web-based audio player applications for seamless playback, chord extraction, and 3D virtual piano visualization.
+- **Tech Stack**: `JavaScript`, `HTML5`, `CSS3`
+- **Live URL**: [https://alexcvarghese.github.io/alexa-player/](https://alexcvarghese.github.io/alexa-player/)
 
 #### 🌿 **[Air Quality Model (AQI Predictor)](https://github.com/Alexcvarghese/Air-Quality-Model-)**
-- **Description**: An interactive Streamlit web application that forecasts air quality index based on environmental parameters and atmospheric pollutants.
-- **Key Features**:
-  - Interactive web inputs with real-time prediction output.
-  - Machine learning modeling paired with dynamic data visualizations.
-- **Tech Stack**: `Python`, `Streamlit`, `Jupyter Notebook`, `Machine Learning`
-
-#### 🎵 **[Alexa Player](https://github.com/Alexcvarghese/alexa-player)** / **[Vibe Player](https://github.com/Alexcvarghese/vibeplayer)**
-- **Description**: Lightweight, web-based audio player applications for seamless playback and playlist management.
-- **Tech Stack**: `JavaScript`, `HTML5`, `CSS3`
 
 ---
 
