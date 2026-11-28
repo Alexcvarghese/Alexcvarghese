@@ -84,6 +84,14 @@
 
 ### 📂 Featured Projects
 
+#### 🖐️ **[AirChord Studio (Hand Gesture Synthesizer)](https://github.com/Alexcvarghese/open_cam_music)**
+- **Description**: A high-performance, real-time computer vision musical instrument. Tracks 21 skeletal hand landmarks using MediaPipe Hands and continuously synthesizes rich polyphonic musical chords and soundscapes via Web Audio API.
+- **Key Features**:
+  - Real-time 21-landmark 3D skeletal hand tracking.
+  - Polyphonic Web Audio API synthesis engine (Sine, Saw, Square, Tri).
+  - Native support for DroidCam & USB webcams with natural Mirror Mode.
+- **Tech Stack**: `JavaScript`, `MediaPipe Hands`, `Web Audio API`, `Python`, `HTML5/CSS3`
+
 #### 🌿 **[Air Quality Model (AQI Predictor)](https://github.com/Alexcvarghese/Air-Quality-Model-)**
 - **Description**: An interactive Streamlit web application that forecasts air quality index based on environmental parameters and atmospheric pollutants.
 - **Key Features**:
