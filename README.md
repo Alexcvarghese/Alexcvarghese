@@ -84,6 +84,14 @@
 
 ### 📂 Featured Projects
 
+#### 🏫 **[SchoolSphere (Multi-School Website Platform & Admin CMS)](https://github.com/Alexcvarghese/SchoolSphere)**
+- **Description**: A local-first, multi-school website platform where a single installation powers multiple independent school websites — each with 24+ dynamic public pages, custom live themes, and a strictly isolated Admin Dashboard.
+- **Key Features**:
+  - Normalized 33-table MySQL 8 schema with strict `school_id` tenant isolation.
+  - Role-Based Access Control (`Super Admin`, `School Admin`, `Editor`, `Viewer`).
+  - Bcrypt auth, HTTP-only sessions, CSRF protection, and Multer media management.
+- **Tech Stack**: `React 18`, `Vite`, `Bootstrap 5`, `Node.js`, `Express`, `MySQL 8`
+
 #### 🖐️ **[AirChord Studio (Hand Gesture Synthesizer)](https://github.com/Alexcvarghese/open_cam_music)** &nbsp; [![Live Demo](https://img.shields.io/badge/Demo-Live_App-059669?style=flat-square&logo=google-chrome&logoColor=white)](https://alexcvarghese.github.io/open_cam_music/)
 - **Description**: A high-performance, real-time computer vision musical instrument. Tracks 21 skeletal hand landmarks using MediaPipe Hands and continuously synthesizes rich polyphonic musical chords and soundscapes via Web Audio API.
 - **Key Features**:
@@ -99,6 +107,11 @@
 - **Live URL**: [https://alexcvarghese.github.io/alexa-player/](https://alexcvarghese.github.io/alexa-player/)
 
 #### 🌿 **[Air Quality Model (AQI Predictor)](https://github.com/Alexcvarghese/Air-Quality-Model-)**
+- **Description**: An interactive Streamlit web application that forecasts air quality index based on environmental parameters and atmospheric pollutants.
+- **Key Features**:
+  - Interactive web inputs with real-time prediction output.
+  - Machine learning modeling paired with dynamic data visualizations.
+- **Tech Stack**: `Python`, `Streamlit`, `Jupyter Notebook`, `Machine Learning`
 
 ---
 
